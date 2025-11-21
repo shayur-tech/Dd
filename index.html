@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deriv Chart</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+
+<body>
+    <h2>Deriv Live Chart</h2>
+
+    <!-- Timeframe Buttons -->
+    <div id="timeframes">
+        <button data-tf="1">1s</button>
+        <button data-tf="60">1m</button>
+        <button data-tf="300">5m</button>
+        <button data-tf="900">15m</button>
+        <button data-tf="3600">1h</button>
+    </div>
+
+    <div id="chart"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

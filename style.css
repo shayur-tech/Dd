@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    height: 100vh;
+}
+
+#chart {
+    height: 80vh;
+    width: 100%;
+}
